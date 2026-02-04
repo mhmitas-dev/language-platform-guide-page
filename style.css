@@ -2,28 +2,41 @@
    ROOT VARIABLES & RESET
 ================================ */
 :root {
-    /* Color Palette - Modern calm theme */
-    --primary-color: #3b82f6;
-    /* Vibrant blue */
-    --primary-dark: #2563eb;
-    --primary-light: #60a5fa;
-    --secondary-color: #06b6d4;
-    /* Cyan for global connection */
-    --accent-color: #f59e0b;
+    /* Color Palette - Modern dark theme */
+    --primary-color: #60a5fa;
+    /* Bright blue for dark mode */
+    --primary-dark: #3b82f6;
+    --primary-light: #93c5fd;
+    --secondary-color: #22d3ee;
+    /* Bright cyan for global connection */
+    --accent-color: #fbbf24;
     /* Warm amber for highlights */
-    --text-dark: #0f172a;
-    --text-light: #475569;
-    --text-muted: #64748b;
-    --bg-primary: #f8fafc;
-    /* Soft off-white */
-    --bg-secondary: #ffffff;
-    --bg-accent: #eff6ff;
-    /* Light blue tint */
-    --border-color: #e2e8f0;
-    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.03);
-    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05);
-    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.08);
-    --shadow-hover: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    --text-dark: #f1f5f9;
+    --text-light: #cbd5e1;
+    --text-muted: #94a3b8;
+    --bg-primary: #0f172a;
+    /* Deep dark blue */
+    --bg-secondary: #1e293b;
+    /* Slightly lighter dark */
+    --bg-accent: #1e3a5f;
+    /* Dark blue tint */
+    --border-color: #334155;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+    --shadow-hover: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+
+    /* Special section colors */
+    --special-bg-start: #422006;
+    /* Dark amber/brown */
+    --special-bg-end: #713f12;
+    /* Slightly lighter dark amber */
+    --special-border: #f59e0b;
+    /* Amber border */
+    --special-heading: #fbbf24;
+    /* Bright amber for headings */
+    --special-subheading: #f59e0b;
+    /* Medium amber */
 
     /* Typography */
     --font-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -257,8 +270,8 @@ em {
            SPECIAL FOCUS SECTION
            ================================ */
 .special-focus {
-    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
-    border: 1px solid #fbbf24;
+    background: linear-gradient(135deg, var(--special-bg-start) 0%, var(--special-bg-end) 100%);
+    border: 1px solid var(--special-border);
     border-radius: 16px;
     padding: 3rem;
     margin: 4rem 0;
@@ -266,18 +279,18 @@ em {
 }
 
 .special-focus h2 {
-    color: #92400e;
-    border-bottom-color: #f59e0b;
+    color: var(--special-heading);
+    border-bottom-color: var(--special-border);
     font-size: 1.875rem;
 }
 
 .special-focus h3 {
-    color: #b45309;
+    color: var(--special-subheading);
     font-size: 1.5rem;
 }
 
 .special-focus h4 {
-    color: #d97706;
+    color: var(--special-subheading);
     font-size: 1.25rem;
 }
 
@@ -305,7 +318,7 @@ em {
 }
 
 .tips-do {
-    background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+    background: linear-gradient(135deg, #064e3b 0%, #065f46 100%);
     border-left: 4px solid #10b981;
     padding: 2rem;
     border-radius: 12px;
@@ -313,7 +326,7 @@ em {
 }
 
 .tips-dont {
-    background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+    background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%);
     border-left: 4px solid #ef4444;
     padding: 2rem;
     border-radius: 12px;
@@ -324,6 +337,12 @@ em {
 .tips-dont h4 {
     margin-top: 0;
     font-size: 1.25rem;
+    color: var(--text-dark);
+}
+
+.tips-do p,
+.tips-dont p {
+    color: var(--text-light);
 }
 
 /* ================================
